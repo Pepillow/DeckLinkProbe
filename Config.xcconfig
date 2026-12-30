@@ -1,0 +1,5 @@
+// EDITA SOLO ESTAS DOS LÍNEAS
+// 1) Tu Team ID (10 caracteres): developer.apple.com > Account > Membership details
+DEVELOPMENT_TEAM = CAMBIAME00
+// 2) Un identificador único tuyo, en minúsculas y sin espacios
+APP_BUNDLE_ID = com.cambiame.decklinkprobe
